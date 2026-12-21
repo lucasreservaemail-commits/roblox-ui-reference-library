@@ -1,0 +1,52 @@
+# Referências visuais — coleção inicial
+
+Esta coleção reúne cinco referências enviadas pelo usuário. Os arquivos de imagem ainda precisam ser adicionados ao repositório.
+
+## 01 — Mad Lab
+**Categoria:** Roblox / laboratório / sci-fi industrial
+
+- Interface de menu principal com composição assimétrica.
+- Título grande à esquerda, navegação concentrada no lado esquerdo e painel de recompensa diária à direita.
+- Paleta escura com verde ácido, ciano e amarelo de sinalização.
+- Linguagem visual industrial, placas de segurança, contornos fortes e tipografia condensada.
+- Observar a hierarquia e o equilíbrio entre menu e cenário.
+
+## 02 — Mad Lab Design System
+**Categoria:** Design system / componentes
+
+- Paleta por função: azul, roxo, vermelho, verde e dourado.
+- Biblioteca de botões com estados normal, hover, pressed e disabled.
+- Ícones, medalhões, slots de raridade e componentes de HUD.
+- Exemplo útil de documentação visual de componentes e consistência de estados.
+- Não copiar a paleta ou os componentes automaticamente para outros jogos.
+
+## 03 — Nitro Nights
+**Categoria:** Roblox / street racing / arcade
+
+- Identidade de corrida arcade com roxo, laranja, preto e branco.
+- Tipografia display pesada e inclinada, com contorno e sombra gráfica.
+- Telas de garagem e HUD de corrida apresentadas em perspectiva.
+- Composição dinâmica, recortes angulares e alto contraste.
+- Observar como o tema aparece na tipografia, nos painéis e nos indicadores.
+
+## 04 — Mossling Isles
+**Categoria:** Roblox / pet simulator / cartoon
+
+- Identidade colorida e amigável, com azul, verde, amarelo e rosa.
+- Tipografia arredondada e expressiva.
+- Interfaces de loja, ovos, inventário e coleção.
+- Botões e slots com contornos escuros e hierarquia visual acessível.
+- Observar legibilidade e organização de muitos itens sem perder a linguagem cartoon.
+
+## 05 — Hollow Pines
+**Categoria:** Roblox / horror survival / investigação
+
+- Identidade escura, atmosférica e editorial.
+- Tipografia serifada de inspiração antiga.
+- Diário de pistas, evidências, mapa e HUD minimalista.
+- Paleta de preto, papel envelhecido, marfim e pequenos acentos vermelhos.
+- Observar como a temática é incorporada aos próprios componentes sem prejudicar a leitura.
+
+## Diretriz de uso
+
+Use estas referências como estudo de composição, hierarquia, tipografia, materiais, componentes e estados. Não trate os exemplos como templates para copiar. Cada projeto deve ter uma identidade própria e respeitar o universo e as funcionalidades reais do jogo.
