@@ -63,3 +63,15 @@ Use estas referências como estudo de composição, hierarquia, tipografia, mate
 - **Análise detalhada:** [Shindo Life — UI Reference Notes](roblox/shindo-life/shindo-life-ui-reference-notes.md).
 - As capturas originais ainda não estão hospedadas no repositório; esta página contém a análise textual e a classificação.
 
+## 07 — Portfólios e estudos adicionais de UI
+**Categoria:** Roblox / portfólios de designers / implementação
+
+- MrCandyDev: portfólio amplo com menus, loja, inventário, recompensas, seleção de personagem e trabalhos hand-drawn.
+- Phaxyi / Miner's Hell: telas 2D e demonstração de UI/builds com animações.
+- Jeremiah: placares, menus temáticos e exemplos com vistas frontal e lateral; inclui link para o portfólio atual.
+- Exvicist: portfólio de desenvolvimento, UI e programação; detalhes das telas devem ser avaliados diretamente na publicação.
+- Develuper: menu principal com câmera dinâmica, efeitos e animações.
+- The Descent: estudo de sistema visual coerente entre HUD, inventário, loja, forja e raridade.
+- **Índice detalhado:** [Portfólios e estudos adicionais](roblox/portfolios/additional-ui-portfolios-and-video-studies.md).
+- Apenas links e observações foram armazenados; nenhum asset protegido foi copiado.
+
