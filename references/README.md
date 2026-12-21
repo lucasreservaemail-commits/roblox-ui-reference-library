@@ -50,3 +50,16 @@ Esta coleção reúne cinco referências enviadas pelo usuário. Os arquivos de 
 ## Diretriz de uso
 
 Use estas referências como estudo de composição, hierarquia, tipografia, materiais, componentes e estados. Não trate os exemplos como templates para copiar. Cada projeto deve ter uma identidade própria e respeitar o universo e as funcionalidades reais do jogo.
+
+## 06 — Shindo Life
+**Categoria:** Roblox / ninja anime / RPG
+
+- Referências enviadas pelo usuário após o cliente indicar preferência pelo estilo de Shindo Life.
+- Menu principal assimétrico com lettering de pincel e personagem 3D em destaque.
+- Seleção de mapa ilustrada com símbolos circulares de tinta.
+- Notificação compacta com moldura verde/dourada.
+- HUD inferior com HP, MD, CHI, STM e atalhos de habilidades.
+- Menus de atributos e missões com linguagem de pergaminho, molduras em camadas, pinceladas pretas e ícones de alto contraste.
+- **Análise detalhada:** [Shindo Life — UI Reference Notes](roblox/shindo-life/shindo-life-ui-reference-notes.md).
+- As capturas originais ainda não estão hospedadas no repositório; esta página contém a análise textual e a classificação.
+
