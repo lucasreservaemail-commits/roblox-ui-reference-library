@@ -75,3 +75,13 @@ Use estas referências como estudo de composição, hierarquia, tipografia, mate
 - **Índice detalhado:** [Portfólios e estudos adicionais](roblox/portfolios/additional-ui-portfolios-and-video-studies.md).
 - Apenas links e observações foram armazenados; nenhum asset protegido foi copiado.
 
+## 08 — Jogos Roblox inspirados em Naruto
+**Categoria:** RPG ninja / anime / comparação de sistemas
+
+- Shindo Life: referência visual principal porque é o estilo explicitamente aprovado pelo cliente.
+- Wukashi: apoio para atributos, árvore de habilidades, clãs, aldeias e progressão.
+- Shinobi Reborn: apoio para atalhos, habilidades, controles e integração com combate.
+- Shinobi: Project: apoio secundário para sistemas de personagem e progressão.
+- **Índice comparativo:** [Jogos ninja — seleção para Shinobi Eternal](naruto-inspired-games/selected-comparison-for-shinobi-eternal.md).
+- Hierarquia importante: Shindo Life orienta a linguagem visual; os demais ajudam a estudar sistemas. Não misturar tudo como se fossem referências estéticas equivalentes.
+
